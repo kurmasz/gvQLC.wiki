@@ -12,5 +12,5 @@ The problem is that `extest` doesn't correctly pass `EXTENSION_DEV_PATH` to the 
 In order for certain commands like `openResources` to work in Linux, either
 * /tmp/test-resources/VSCode-linux-x64/chrome-sandbox needs to run with `setuid root`, or 
 * `codeUtil.js` in `vscode-extension-tester` needs to set the `--no-sandbox` flag.
-If you are an environment (like our student Linux lab) without `sudo` privileges, `setvuid` is not an option.
-See https://github.com/redhat-developer/vscode-extension-tester/issues/2050
+If you are an environment (like our student Linux lab) without `sudo` privileges, `setuid` is not an option.
+(See https://github.com/redhat-developer/vscode-extension-tester/issues/2050.)
