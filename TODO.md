@@ -8,7 +8,7 @@ Testing
   2. View all quiz questions
   3. Add a quiz question
   4. Go back to the view tab, click refresh, and verify that the new question appears.
-
+* Verify that "Copy and Paste code" works on the add quiz question view. 
 
 Features:
 * Remove redundant leading whitespace when adding questions. For example, if the selected text is all indented at least 4 spaces,
