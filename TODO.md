@@ -1,4 +1,4 @@
-Testing
+Testing (for anybody)
 * Can view newly added questions
   1. Open a project with existing questions
   1. add a quiz question, then 
@@ -9,6 +9,13 @@ Testing
   3. Add a quiz question
   4. Go back to the view tab, click refresh, and verify that the new question appears.
 * Verify that "Copy and Paste code" works on the add quiz question view. 
+
+
+Testing (For Zack)
+* `addQuizQuestion` uses `config()` to get `submissionRoot`. What does / should happen 
+  if the config file hasn't been created yet?  Use the default? Refuse to continue?
+
+
 
 Features:
 * Remove redundant leading whitespace when adding questions. For example, if the selected text is all indented at least 4 spaces,
