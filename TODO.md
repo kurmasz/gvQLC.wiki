@@ -11,12 +11,6 @@ Testing (for anybody)
 * Verify that "Copy and Paste code" works on the add quiz question view. 
 
 
-Testing (For Zack)
-* `addQuizQuestion` uses `config()` to get `submissionRoot`. What does / should happen 
-  if the config file hasn't been created yet?  Use the default? Refuse to continue?
-
-
-
 Features:
 * Remove redundant leading whitespace when adding questions. For example, if the selected text is all indented at least 4 spaces,
   then remove those four spaces when setting up the "add question" view.
