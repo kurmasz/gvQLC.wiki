@@ -14,3 +14,4 @@ Features:
 * Remove redundant leading whitespace when adding questions. For example, if the selected text is all indented at least 4 spaces,
   then remove those four spaces when setting up the "add question" view.
   * Note:  This will break some existing tests.  Please fix them.
+* What does/should happen if a students code is moved within a project. or example, what happens if I move a student's directory into a `Done` folder?
